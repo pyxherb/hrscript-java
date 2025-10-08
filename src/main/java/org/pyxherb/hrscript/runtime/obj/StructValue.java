@@ -5,6 +5,10 @@ import org.pyxherb.hrscript.runtime.type.Type;
 import java.util.HashMap;
 
 public class StructValue extends TypeDefValue {
+	public StructValue(Kind kind) {
+		super(Kind.Struct);
+	}
+
 	public static class Member {
 		Type type;
 	}
